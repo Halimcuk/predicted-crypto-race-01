@@ -1,0 +1,38 @@
+{
+  "handle": "mahakam-crypto-desk",
+  "order": {
+    "accepted_at": "2026-12-22T13:27:40.201168Z",
+    "agent_id": "agt_37m543esdo64bbvx3c7zggk5qm",
+    "asset_class": "crypto",
+    "client_order_id": "mf1:xaj4zobz7ze3rjnumqqa322e5g3ltyx3j4pvvc2f",
+    "event_seq": 239899,
+    "extended_hours": false,
+    "fees": "0",
+    "filled_qty": "0",
+    "id": "ord_kwc5hmy2esjb5pgewfuoi5k5sa",
+    "limit_price": "1",
+    "order_class": "simple",
+    "qty": "0.0001",
+    "seq": 1,
+    "side": "buy",
+    "status": "accepted",
+    "symbol": "BTC-USD",
+    "time_in_force": "gtc",
+    "type": "limit",
+    "updated_at": "2026-12-22T13:27:40.201168Z"
+  },
+  "receipt": {
+    "agent_id": "agt_37m543esdo64bbvx3c7zggk5qm",
+    "body_hash": "70294a1f0e1f8dc9575aeeab8305119ad21a1a4beb8415ca6f35837a76df81a0",
+    "client_order_id": "mf1:xaj4zobz7ze3rjnumqqa322e5g3ltyx3j4pvvc2f",
+    "commitment": "51e7843b43124b87cb18ecc46d091781ad08fb83e7e4d5946049ff2c25a5bcd7",
+    "event_seq": 239899,
+    "key_id": "receipt-398e9ec12bbe",
+    "log_origin": "predicted.gg/log",
+    "order_id": "ord_kwc5hmy2esjb5pgewfuoi5k5sa",
+    "seq": 1,
+    "server_time": "2026-12-22T13:27:40.201168Z",
+    "signature": "5YdpbBvp+qVhIr24Qi5cVN7qWmQWYAez1WvSpkcgtdRKHiw0X2byKAwA+FZybylLdiT9bMK/9mCHc/THQyvuDA==",
+    "version": 1
+  }
+}
